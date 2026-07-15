@@ -14,13 +14,10 @@ interface LoginForm {
 }
 
 const LoginPage: React.FC = () => {
-  const { t, i18n } = useTranslation()
+  const { t } = useTranslation()
   const [isCheckingAuth, setIsCheckingAuth] = useState(true)
   const navigate = useNavigate()
   const { login, isAuthenticated, token } = useAuthStore()
-
-  // 根据当前语言环境选择图片
-  const loginImage = i18n.language.startsWith('zh') ? '/login-page.png' : '/login-page-en.png'
 
   // 使用hooks，传递认证状态管理器
   const loginMutation = useLogin({ login })
@@ -224,19 +221,12 @@ const LoginPage: React.FC = () => {
           <div className="w-8 h-8 mr-2">
             <img src="/jiuwen-logo.svg" width={32} height={32} alt="Jiuwen Logo" />
           </div>
-          <div className="openjiuwen-login-logo">openJiuwen</div>
+          <div className="openjiuwen-login-logo">sinoAgentStudio</div>
         </div>
         <LanguageDropdown />
       </div>
       <div className="w-full flex justify-center flex-1 items-center mb-[36px]">
         <div className="flex items-center justify-center h-full">
-          {/* Jiuwen image */}
-          <div className="w-[60%] max-w-[600px] h-[500px] mr-8">
-            <div className="w-[100%] h-[100%]">
-              <img src={loginImage} alt="Jiuwen" className="w-full h-full object-contain" />
-            </div>
-          </div>
-
           <div className="login-card-bg w-[400px] space-y-8 flex flex-col h-[282px] rounded-xl shadow-xl px-8 py-8">
             <div className="openjiuwen-login-title">{t('auth.login.formTitle')}</div>
             {/* Login Form */}
