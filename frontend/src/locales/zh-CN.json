@@ -343,7 +343,7 @@
     "login": {
       "title": "登录",
       "subtitle": "欢迎回来！请登录您的账户",
-      "formTitle": "开启openJiuwen之旅",
+      "formTitle": "开启sinoAgentStudio之旅",
       "username": "用户名",
       "usernamePlaceholder": "请输入用户空间名称（邮箱格式）",
       "password": "密码",

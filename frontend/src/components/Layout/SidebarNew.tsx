@@ -139,10 +139,10 @@ const SidebarNew: React.FC<SidebarProps> = ({
         <div className={`flex items-center h-12 ${isCollapsed ? 'px-3 justify-center' : 'px-4 justify-between'} shrink-0`}>
           <div className="flex items-center">
             <div className="flex items-center justify-center">
-              <img src="/jiuwen-logo.svg" width={20} height={20} alt="Jiuwen Logo" />
+              <img src="/jiuwen-logo.svg" width={20} height={20} alt="sinoAgentStudio Logo" />
             </div>
             <div className={`overflow-hidden transition-all duration-200 ${isCollapsed ? 'w-0 opacity-0' : 'w-auto opacity-100'}`}>
-              <span className="text-[16px] font-[800] leading-5 text-common-text-black dark:text-gray-100 whitespace-nowrap ml-2">openJiuwen</span>
+              <span className="text-[16px] font-[800] leading-5 text-common-text-black dark:text-gray-100 whitespace-nowrap ml-2">sinoAgentStudio</span>
             </div>
           </div>
         </div>
@@ -202,7 +202,7 @@ const SidebarNew: React.FC<SidebarProps> = ({
           `}
         >
           <span className="text-gray-400 text-[10px] whitespace-nowrap">
-            openJiuwen v{packageJson.version} ({t('layout.sidebar.version')})
+            sinoAgentStudio v{packageJson.version} ({t('layout.sidebar.version')})
           </span>
         </div>
 

@@ -343,7 +343,7 @@
     "login": {
       "title": "Login",
       "subtitle": "Welcome back! Please login to your account",
-      "formTitle": "Start your openJiuwen journey",
+      "formTitle": "Start your sinoAgentStudio journey",
       "username": "Username",
       "usernamePlaceholder": "Enter userspace name (email format)",
       "password": "Password",

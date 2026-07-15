@@ -177,9 +177,7 @@ const UserLoginPage: React.FC = () => {
   // 获取用户空间
   const userSpacesQuery = useUserSpaces({ enabled: false }) // 初始禁用，避免401错误
 
-  const { t, i18n } = useTranslation()
-  // 根据当前语言环境选择图片
-  const loginImage = i18n.language.startsWith('zh') ? '/login-page.png' : '/login-page-en.png'
+  const { t } = useTranslation()
   // 表单配置 - 根据不同标签使用不同的验证规则
   const {
     register,
@@ -932,19 +930,12 @@ const UserLoginPage: React.FC = () => {
           <div className="w-8 h-8 mr-2">
             <img src="/jiuwen-logo.svg" width={64} height={64} alt="Jiuwen Logo" />
           </div>
-          <div className="text-xl font-[800] item-end mt-2">openJiuwen</div>
+          <div className="text-xl font-[800] item-end mt-2">sinoAgentStudio</div>
         </div>
         <LanguageDropdown />
       </div>
       <div className="w-full flex justify-center flex-1 items-center">
         <div className="flex items-center justify-center h-full">
-          {/* 左侧图片 */}
-          <div className="w-[60%] max-w-[600px] h-[500px] mr-8 hidden lg:block">
-            <div className="w-[100%] h-[100%]">
-              <img src={loginImage} alt="Jiuwen" className="w-full h-full object-contain" />
-            </div>
-          </div>
-
           {/* 右侧表单区域 */}
           <div className="w-full max-w-[400px] space-y-8 flex flex-col h-auto rounded-xl shadow-xl px-8 py-8">
             {/* 标题 */}
