@@ -19,7 +19,7 @@ export default defineConfig(({ command, mode }) => {
       },
     },
     server: {
-      port: parseInt(env.FRONTEND_PORT) || 3000,
+      port: parseInt(env.FRONTEND_PORT) || 8080,
       host: env.HOST || '0.0.0.0',
       proxy: {
         '/api': {

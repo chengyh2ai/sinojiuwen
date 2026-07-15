@@ -84,7 +84,7 @@ uv.lock
 *.db
 backend/venv/*
 .conda/*
-openjiuwen_studio.egg-info
+*.egg-info/
 
 # Deployment
 scripts/.env.custom
